@@ -1,0 +1,10 @@
+{
+  "name": "Remix صلاتي - مواقيت الصلاة والأذان",
+  "description": "تطبيق آيفون متكامل لمتابعة الصلوات الخمس ومواقيت الأذان الدقيقة وإشعارات الصلاة واتجاه القبلة والأذكار والتسبيح.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

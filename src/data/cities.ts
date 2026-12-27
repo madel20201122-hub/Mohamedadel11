@@ -1,0 +1,43 @@
+import { CalculationMethodId, CityPreset } from '../types/prayer';
+
+export const CITIES: CityPreset[] = [
+  { id: 'makkah', name: 'مكة المكرمة', country: 'المملكة العربية السعودية', lat: 21.4225, lng: 39.8262, defaultMethod: 'UmmAlQura' },
+  { id: 'madinah', name: 'المدينة المنورة', country: 'المملكة العربية السعودية', lat: 24.4672, lng: 39.6111, defaultMethod: 'UmmAlQura' },
+  { id: 'riyadh', name: 'الرياض', country: 'المملكة العربية السعودية', lat: 24.7136, lng: 46.6753, defaultMethod: 'UmmAlQura' },
+  { id: 'jeddah', name: 'جدة', country: 'المملكة العربية السعودية', lat: 21.4858, lng: 39.1925, defaultMethod: 'UmmAlQura' },
+  { id: 'dammam', name: 'الدمام', country: 'المملكة العربية السعودية', lat: 26.4207, lng: 50.0888, defaultMethod: 'UmmAlQura' },
+  { id: 'dubai', name: 'دبي', country: 'الإمارات العربية المتحدة', lat: 25.2048, lng: 55.2708, defaultMethod: 'Dubai' },
+  { id: 'abudhabi', name: 'أبوظبي', country: 'الإمارات العربية المتحدة', lat: 24.4539, lng: 54.3773, defaultMethod: 'Dubai' },
+  { id: 'doha', name: 'الدوحة', country: 'قطر', lat: 25.2854, lng: 51.531, defaultMethod: 'Qatar' },
+  { id: 'kuwait', name: 'مدينة الكويت', country: 'الكويت', lat: 29.3759, lng: 47.9774, defaultMethod: 'Kuwait' },
+  { id: 'manama', name: 'المنامة', country: 'البحرين', lat: 26.2285, lng: 50.586, defaultMethod: 'UmmAlQura' },
+  { id: 'muscat', name: 'مسقط', country: 'عُمان', lat: 23.588, lng: 58.3829, defaultMethod: 'UmmAlQura' },
+  { id: 'cairo', name: 'القاهرة', country: 'مصر', lat: 30.0444, lng: 31.2357, defaultMethod: 'Egyptian' },
+  { id: 'alexandria', name: 'الإسكندرية', country: 'مصر', lat: 31.2001, lng: 29.9187, defaultMethod: 'Egyptian' },
+  { id: 'amman', name: 'عمّان', country: 'الأردن', lat: 31.9454, lng: 35.9284, defaultMethod: 'MuslimWorldLeague' },
+  { id: 'jerusalem', name: 'القدس', country: 'فلسطين', lat: 31.7683, lng: 35.2137, defaultMethod: 'Egyptian' },
+  { id: 'beirut', name: 'بيروت', country: 'لبنان', lat: 33.8938, lng: 35.5018, defaultMethod: 'Egyptian' },
+  { id: 'damascus', name: 'دمشق', country: 'سوريا', lat: 33.5138, lng: 36.2765, defaultMethod: 'Egyptian' },
+  { id: 'baghdad', name: 'بغداد', country: 'العراق', lat: 33.3152, lng: 44.3661, defaultMethod: 'UmmAlQura' },
+  { id: 'khartoum', name: 'الخرطوم', country: 'السودان', lat: 15.5007, lng: 32.5599, defaultMethod: 'Egyptian' },
+  { id: 'tripoli', name: 'طرابلس', country: 'ليبيا', lat: 32.8872, lng: 13.1913, defaultMethod: 'Egyptian' },
+  { id: 'tunis', name: 'تونس', country: 'تونس', lat: 36.8065, lng: 10.1815, defaultMethod: 'MuslimWorldLeague' },
+  { id: 'algiers', name: 'الجزائر', country: 'الجزائر', lat: 36.7538, lng: 3.0588, defaultMethod: 'MuslimWorldLeague' },
+  { id: 'rabat', name: 'الرباط', country: 'المغرب', lat: 34.0209, lng: -6.8416, defaultMethod: 'MuslimWorldLeague' },
+  { id: 'istanbul', name: 'إسطنبول', country: 'تركيا', lat: 41.0082, lng: 28.9784, defaultMethod: 'Turkey' },
+  { id: 'london', name: 'لندن', country: 'المملكة المتحدة', lat: 51.5074, lng: -0.1278, defaultMethod: 'MuslimWorldLeague' },
+  { id: 'paris', name: 'باريس', country: 'فرنسا', lat: 48.8566, lng: 2.3522, defaultMethod: 'MuslimWorldLeague' },
+  { id: 'newyork', name: 'نيويورك', country: 'الولايات المتحدة', lat: 40.7128, lng: -74.006, defaultMethod: 'NorthAmerica' },
+];
+
+export const CALCULATION_METHODS: { id: CalculationMethodId; name: string; region: string }[] = [
+  { id: 'UmmAlQura', name: 'أم القرى', region: 'السعودية والخليج' },
+  { id: 'Egyptian', name: 'الهيئة المصرية العامة للمساحة', region: 'مصر وشمال أفريقيا' },
+  { id: 'MuslimWorldLeague', name: 'رابطة العالم الإسلامي', region: 'أوروبا والمشرق' },
+  { id: 'Dubai', name: 'هيئة الشؤون الإسلامية بدبي', region: 'الإمارات العربية المتحدة' },
+  { id: 'Kuwait', name: 'وزارة الأوقاف الكويتية', region: 'الكويت' },
+  { id: 'Qatar', name: 'وزارة الأوقاف القطرية', region: 'قطر' },
+  { id: 'Turkey', name: 'رئاسة الشؤون الدينية (ديانت)', region: 'تركيا' },
+  { id: 'Karachi', name: 'جامعة العلوم الإسلامية بكراتشي', region: 'جنوب آسيا' },
+  { id: 'NorthAmerica', name: 'الجمعية الإسلامية لأمريكا الشمالية', region: 'أمريكا الشمالية' },
+];
